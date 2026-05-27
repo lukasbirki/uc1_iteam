@@ -1,0 +1,22 @@
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# RStudio project file (optional to ignore)
+*.Rproj
+
+# R Markdown caches and outputs
+*_cache/
+cache/
+*.utf8.md
+*.knit.md
+*.html
+*.nb.html
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
